@@ -1,0 +1,5 @@
+Comandos de Maquinas Virtuais
+
+lsblk - Lista os discos e as particoes com os respetivos pontos de montagem.
+df -h - Mostra o espaco total, usado e livre em cada sistema de ficheiros.
+free -h - Exibe a quantidade de memoria RAM e swap disponivel e utilizada.
