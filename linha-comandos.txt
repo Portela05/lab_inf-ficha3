@@ -1,0 +1,5 @@
+Comandos da Linha de Comandos
+
+ls - Lista os ficheiros e pastas da diretoria atual.
+cd - Muda a diretoria de trabalho.
+mkdir - Cria uma nova diretoria.
