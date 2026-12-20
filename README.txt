@@ -1,4 +1,4 @@
-Guia de comandos - Lab_Inf LESI
+Guia Pratico de Comandos Linux e Git - LESI
 
 Elementos do grupo:
 - Diogo do Vale Portela
