@@ -1,4 +1,4 @@
-Guia de comandos - Lab_Inf LESI
+Manual de Comandos - Lab_Inf LESI
 
 Elementos do grupo:
 - Diogo do Vale Portela
