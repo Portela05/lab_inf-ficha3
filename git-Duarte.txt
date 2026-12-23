@@ -1,0 +1,5 @@
+git status – Mostra o estado atual do repositório (ficheiros alterados, novos ou prontos para guardar).
+
+git add . – Prepara todas as alterações feitas para serem guardadas.
+
+git commit -m "mensagem" – Guarda essas alterações no histórico local com uma descrição.
