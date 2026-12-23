@@ -4,3 +4,4 @@ git branch <nome> - Cria um novo ramo (branch) de desenvolvimento no repositóri
 git checkout <ramo> - Muda o diretório de trabalho atual para o ramo especificado.
 git log - Mostra o histórico de commits realizados no repositório.
 
+git status - mostra o estado do repositorio 
