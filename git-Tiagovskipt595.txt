@@ -1,0 +1,3 @@
+git stash: guarda temporariamente as alterações que ainda não foram commited e limpa a diretoria de trabalho. Para as recuperar, usas git stash pop.
+git pull: vai buscar as alterações do repositório remoto e integra-as no teu branch atual.
+git diff: mostra, linha a linha, as diferenças entre os ficheiros alterados e o que está na staging area. Com git diff --staged, vês o que vai entrar no próximo commit.
