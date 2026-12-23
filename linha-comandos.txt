@@ -4,3 +4,4 @@ ls - Lista os ficheiros e pastas da diretoria atual.
 cd - Altera o diretório atual de trabalho.
 mkdir - Cria uma nova diretoria.
 Nova linha adicionada pelo dono.
+Nova linha adicionada pelo dono.
